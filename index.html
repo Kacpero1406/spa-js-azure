@@ -1,31 +1,27 @@
 <!doctype html>
-<html lang="en">
+<html lang="pl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="X-UA-Compatible" content="ie=edge">
-<title>SPA PIAC TEST</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' https://raw.githubusercontent.com; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="Słownik cyberbezpieczeństwa, quiz i projekty w aplikacji jednostronicowej bez frameworka.">
+  <title>Baza wiedzy o cyberbezpieczeństwie</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="header">
-<ul class="Header-links-ul">
-<li class="header-link" id="about-link">About Me</li>
-<li class="header-link" id="contact-link">Contact</li>
-<li class="header-link" id="gallery-link">Gallery</li>
-</ul>
-<button id="theme-toggle">Toggle Theme</button>
+<header class="site-header">
+  <nav aria-label="Główne menu">
+    <a href="./" data-page="start">Start</a>
+    <a href="?strona=slownik" data-page="slownik">Słownik</a>
+    <a href="?strona=quiz" data-page="quiz">Quiz</a>
+    <a href="?strona=projekty" data-page="projekty">Projekty</a>
+  </nav>
+  <button type="button" id="theme">Ciemny motyw</button>
 </header>
-<main>
-<h1 class="title">Hello World!</h1>
-<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry...</p>
-</main>
-
-<div id="modal" class="modal">
-<span id="modal-close">✕</span>
-<img id="modal-img">
-</div>
-
-<script src="js/router.js"></script>
+<main id="outlet" tabindex="-1"></main>
+<footer class="site-footer"><span>Kacper Kulon</span><a href="https://github.com/Kacpero1406/spa-js-azure">Kod na GitHubie</a><a href="https://github.com/Kacpero1406">Inne projekty</a></footer>
+<script type="module" src="app.js"></script>
 </body>
 </html>
